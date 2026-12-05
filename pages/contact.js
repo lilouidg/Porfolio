@@ -62,7 +62,7 @@ if (contactForm) {
     }
 
     formStatus.textContent =
-      "Thank you! Your form passed validation. This demo does not send an email.";
+      "Thank you! Your form was submitted. This does not send an email.";
     contactForm.reset();
 
     requiredFields.forEach(function (fieldId) {
