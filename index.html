@@ -2,15 +2,18 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <title>Porfolio - Home</title>
+    <title>Portfolio - Home</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="index.js" defer></script>
     <link rel="stylesheet" href="styles/style.css" />
     <link rel="stylesheet" href="styles/home_style.css" />
   </head>
   <body>
     <header>
       <p>Luigi Becerra</p>
-      <nav>
-        <ul>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Open navigation menu">☰</button>
+      <nav aria-label="Main navigation">
+        <ul id="nav-links">
           <li><a href="./index.html">Home</a></li>
           <li><a href="pages/work.html">Work</a></li>
           <li><a href="pages/contact.html">Contact Me</a></li>
