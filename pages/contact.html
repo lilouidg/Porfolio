@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Portfolio - Contact Me</title>
+    <script src="../index.js" defer></script>
     <link rel="stylesheet" href="../styles/style.css" />
     <link rel="stylesheet" href="../styles/contact_style.css" />
     <script src="./contact.js" defer></script>
@@ -11,11 +12,12 @@
   <body>
     <header>
       <p>Luigi Becerra</p>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Open navigation menu">☰</button>
       <nav aria-label="Main navigation">
-        <ul>
+        <ul id="nav-links">
           <li><a href="../index.html">Home</a></li>
           <li><a href="./work.html">Work</a></li>
-          <li><a href="./contact.html" aria-current="page">Contact Me</a></li>
+          <li><a href="./contact.html">Contact Me</a></li>
         </ul>
       </nav>
     </header>
