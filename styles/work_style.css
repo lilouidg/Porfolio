@@ -1,52 +1,66 @@
-h3 {
-  color: #eeeded;
-}
-
-.workitem {
-  border: 1px solid #eff306;
-  padding: 10px;
-  margin-bottom: 10px;
-  background-color: #2e2e2e;
-}
-.project {
-  border: 1px solid #000000;
-  padding: 10px;
-  margin-bottom: 10px;
-  background-color: #2e2e2e;
-}
-#workexperience {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 20px;
-}
+/* Work and project cards */
+#workexperience,
 #projectz {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 20px;
+  gap: var(--space-3);
+  margin-top: var(--space-3);
 }
+
+.workitem,
+.project {
+  min-width: 0;
+  padding: var(--space-3);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  box-shadow: 0 4px 14px rgb(23 50 77 / 8%);
+}
+
+.workitem h3,
+.project h3 {
+  color: var(--navy);
+}
+
+.workitem p,
+.project p {
+  color: var(--text);
+}
+
+.project img {
+  display: block;
+  width: 100px;
+  height: 100px;
+  margin: var(--space-2) 0;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.project a {
+  display: inline-block;
+  margin-top: var(--space-1);
+  color: var(--blue);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 @media (min-width: 768px) {
   #workexperience {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+
   #projectz {
-    grid-template-columns: 1fr;
-  }
-}
-@media (min-width: 1200px) {
-  #workexperience {
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-  }
-  #projectz {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
-article p {
-  color: #eeeded;
-}
-article a {
-  color: #a1ffe5e5;
-  text-decoration: none;
+@media (min-width: 1200px) {
+  #workexperience {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  #projectz {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
