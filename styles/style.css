@@ -20,12 +20,6 @@
   box-sizing: border-box;
 }
 
-.henny-penny-regular {
-  font-family: "Henny Penny", system-ui;
-  font-weight: 400;
-  font-style: normal;
-}
-
 html {
   scroll-behavior: smooth;
 }
@@ -37,7 +31,7 @@ body {
   margin: 0;
   background: var(--page-bg);
   color: var(--text);
-  font-family: "Henny Penny", system-ui;
+  font-family: "Fredoka", sans-serif;
   font-size: 16px;
   line-height: 1.7;
 }
