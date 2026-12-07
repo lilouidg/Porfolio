@@ -1,73 +1,74 @@
-/* Contact page styles */
+/* Contact page card and accessible form styling */
 .contact-main {
   display: flex;
   justify-content: center;
   align-items: flex-start;
-  padding: 40px 18px;
+  padding: var(--space-5) var(--space-3);
 }
 
 .contact-card {
   width: 100%;
-  max-width: 620px;
-  padding: 30px;
-  background-color: #ffffff;
-  border: 1px solid #b8dce8;
-  border-radius: 14px;
-  box-shadow: 0 8px 22px rgba(0, 45, 65, 0.12);
+  max-width: 680px;
+  padding: var(--space-4);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--surface);
+  box-shadow: 0 8px 24px rgb(23 50 77 / 10%);
 }
 
 .contact-card h1 {
   margin-top: 0;
-  color: #123b4a;
+  color: var(--navy);
   text-align: center;
 }
 
 .contact-card .intro {
-  margin-bottom: 24px;
-  color: #263943;
+  margin-bottom: var(--space-3);
+  color: var(--muted);
   text-align: center;
 }
 
 .contact-card fieldset {
-  padding: 20px;
-  border: 1px solid #8ab9c9;
+  min-width: 0;
+  padding: var(--space-3);
+  border: 1px solid var(--border);
   border-radius: 10px;
 }
 
 .contact-card legend {
-  padding: 0 8px;
-  color: #123b4a;
-  font-weight: bold;
+  padding: 0 var(--space-1);
+  color: var(--navy);
+  font-weight: 700;
 }
 
 .form-group {
   display: flex;
   flex-direction: column;
-  gap: 7px;
-  margin-bottom: 18px;
+  gap: var(--space-1);
+  margin-bottom: var(--space-2);
 }
 
 .form-group label {
-  color: #173b49;
-  font-weight: bold;
+  color: var(--navy);
+  font-weight: 700;
 }
 
 .form-group input,
 .form-group textarea {
-  box-sizing: border-box;
   width: 100%;
-  padding: 11px 12px;
-  border: 1px solid #668b99;
-  border-radius: 6px;
-  background-color: #ffffff;
-  color: #172b33;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #8296a5;
+  border-radius: 7px;
+  background: #ffffff;
+  color: var(--text);
   font: inherit;
 }
 
 .form-group input:focus,
 .form-group textarea:focus {
-  outline: 3px solid #9bdcf0;
-  border-color: #075a78;
+  border-color: var(--teal);
+  outline: 3px solid #b9dfe0;
 }
 
 .form-group [aria-invalid="true"] {
@@ -77,45 +78,55 @@
 .field-error {
   min-height: 1em;
   color: #a32121;
-  font-weight: bold;
+  font-weight: 600;
 }
 
 .contact-card button {
-  padding: 12px 20px;
+  padding: 12px var(--space-3);
   border: 0;
   border-radius: 7px;
-  background-color: #075a78;
+  background: var(--teal);
   color: #ffffff;
   font: inherit;
-  font-weight: bold;
+  font-weight: 700;
   cursor: pointer;
 }
 
 .contact-card button:hover {
-  background-color: #03445d;
-}
-
-.contact-card button:focus-visible {
-  outline: 3px solid #9bdcf0;
-  outline-offset: 3px;
+  background: var(--teal-dark);
 }
 
 .form-status {
-  min-height: 1.3em;
+  min-height: 1.5em;
+  margin-top: var(--space-2);
   color: #14532d;
-  font-weight: bold;
+  font-weight: 700;
 }
 
-@media (max-width: 600px) {
+@media (max-width: 767px) {
   .contact-main {
-    padding: 24px 12px;
+    padding: var(--space-3) var(--space-2);
   }
 
   .contact-card {
-    padding: 18px;
+    padding: var(--space-3);
   }
 
   .contact-card fieldset {
-    padding: 14px;
+    padding: var(--space-2);
+  }
+}
+
+@media (max-width: 380px) {
+  .contact-main {
+    padding: var(--space-2) var(--space-1);
+  }
+
+  .contact-card {
+    padding: var(--space-2);
+  }
+
+  .contact-card fieldset {
+    padding: 12px;
   }
 }
