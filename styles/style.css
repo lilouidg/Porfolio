@@ -20,6 +20,12 @@
   box-sizing: border-box;
 }
 
+.henny-penny-regular {
+  font-family: "Henny Penny", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
 html {
   scroll-behavior: smooth;
 }
@@ -31,7 +37,7 @@ body {
   margin: 0;
   background: var(--page-bg);
   color: var(--text);
-  font-family: "Inter", sans-serif;
+  font-family: "Henny Penny", system-ui;
   font-size: 16px;
   line-height: 1.7;
 }
@@ -40,7 +46,7 @@ h1,
 h2,
 h3 {
   color: var(--navy);
-  font-family: "Poppins", sans-serif;
+  font-family: inherit;
   line-height: 1.25;
 }
 
@@ -92,7 +98,7 @@ header {
 header > p {
   margin: 0;
   color: #ffffff;
-  font-family: "Poppins", sans-serif;
+  font-family: inherit;
   font-size: 1.25rem;
   font-weight: 700;
 }
