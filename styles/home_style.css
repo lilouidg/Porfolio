@@ -109,3 +109,9 @@
     margin: 1.5rem auto;
   }
 }
+
+
+/* Match the 'WHAT I'M INTO' label to the requested teal */
+.passions-section > .eyebrow {
+  color: #19585D;
+}
