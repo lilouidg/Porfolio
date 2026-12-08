@@ -1,37 +1,111 @@
-/* Home page layout */
-body main > h1 {
-  margin-top: var(--space-2);
+/* Home page introduction and featured interests */
+.home-main {
+  width: min(1100px, 92%);
+  margin: 0 auto;
 }
 
-body main > img {
-  width: 200px;
-  height: 300px;
-  object-fit: cover;
-}
-
-body main > p {
-  max-width: 760px;
-}
-
-body main > ul {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: var(--space-2);
-  margin: var(--space-2) 0 0;
-  padding: 0;
-  list-style: none;
-}
-
-body main > ul li {
-  padding: var(--space-2);
+.home-hero {
+  max-width: 850px;
+  margin: var(--space-4) auto;
+  padding: clamp(1.5rem, 5vw, 3.5rem);
   border: 1px solid var(--border);
-  border-radius: 10px;
+  border-radius: 20px;
   background: var(--surface);
   text-align: center;
 }
 
+.home-hero h1 {
+  margin: 0.4rem 0 1rem;
+  font-size: clamp(2.2rem, 6vw, 3.5rem);
+}
+
+.eyebrow {
+  margin: 0;
+  color: var(--teal, #168f91);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.hero-intro {
+  max-width: 680px;
+  margin: 0 auto;
+  font-size: clamp(1.05rem, 2.5vw, 1.25rem);
+  line-height: 1.8;
+}
+
+.hero-note {
+  margin: 1.25rem 0;
+  font-weight: 500;
+}
+
+.home-cta {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 0.8rem 1.35rem;
+  border-radius: 999px;
+  background: var(--teal, #168f91);
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 180ms ease, opacity 180ms ease;
+}
+
+.home-cta:hover,
+.home-cta:focus-visible {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+.passions-section {
+  padding: 1rem 0 3rem;
+  text-align: center;
+}
+
+.passions-section h2 {
+  margin: 0.5rem 0 1.5rem;
+}
+
+.passion-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+  text-align: left;
+}
+
+.passion-card {
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--surface);
+}
+
+.passion-icon {
+  display: inline-grid;
+  width: 2.8rem;
+  height: 2.8rem;
+  place-items: center;
+  border-radius: 12px;
+  background: var(--background, #eef5f7);
+  color: var(--teal, #168f91);
+  font-size: 1.6rem;
+}
+
+.passion-card h3 {
+  margin: 0.8rem 0 0.4rem;
+}
+
+.passion-card p {
+  margin: 0;
+  line-height: 1.65;
+}
+
 @media (max-width: 767px) {
-  body main > ul {
+  .passion-grid {
     grid-template-columns: 1fr;
+  }
+
+  .home-hero {
+    margin: 1.5rem auto;
   }
 }
