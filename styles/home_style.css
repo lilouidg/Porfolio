@@ -120,8 +120,8 @@
 /* Small Luigi image in the homepage header */
 header .home-brand-image {
   display: block;
-  width: 58px;
-  height: 58px;
+  width: 29px;
+  height: 29px;
   margin: 0;
   border: 2px solid #ffffff;
   border-radius: 50%;
@@ -130,7 +130,7 @@ header .home-brand-image {
 
 @media (max-width: 380px) {
   header .home-brand-image {
-    width: 48px;
-    height: 48px;
+    width: 24px;
+    height: 24px;
   }
 }
