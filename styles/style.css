@@ -230,3 +230,16 @@ footer p {
     font-size: 1.1rem;
   }
 }
+
+
+/* Small Luigi logo displayed consistently in every page header */
+header .home-brand-image {
+  display: block;
+  flex: 0 0 auto;
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  border: 1px solid #ffffff;
+  border-radius: 50%;
+  object-fit: cover;
+}
