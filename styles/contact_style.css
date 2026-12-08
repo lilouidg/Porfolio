@@ -130,3 +130,60 @@
     padding: 12px;
   }
 }
+
+/* About Me section on the Contact/About page */
+.about-profile {
+  margin: var(--space-3) 0 var(--space-4);
+  padding: var(--space-3);
+  border-radius: 12px;
+  background: #edf5f7;
+}
+
+.about-profile h2 {
+  margin-top: 0;
+  color: var(--navy);
+}
+
+.about-profile h3 {
+  margin: var(--space-3) 0 var(--space-1);
+  color: var(--teal-dark);
+}
+
+.about-profile p {
+  margin-bottom: 0;
+}
+
+.hobby-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-2);
+  margin: var(--space-2) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hobby-list li {
+  padding: var(--space-2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  text-align: center;
+}
+
+.contact-divider {
+  height: 1px;
+  margin: var(--space-4) 0;
+  background: var(--border);
+}
+
+.contact-card .contact-heading {
+  margin: 0 0 var(--space-2);
+  color: var(--navy);
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .hobby-list {
+    grid-template-columns: 1fr;
+  }
+}
