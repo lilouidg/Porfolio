@@ -241,3 +241,7 @@
   font-weight: 700;
   overflow-wrap: anywhere;
 }
+/* Give each learning-journey paragraph comfortable breathing room */
+.learning-journey p + p {
+  margin-top: var(--space-3);
+}
