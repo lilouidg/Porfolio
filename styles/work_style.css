@@ -70,9 +70,10 @@
 .project .project-screenshot {
   display: block;
   width: 100%;
-  max-width: 460px;
+  max-width: 100%;
   height: auto;
-  margin: 1rem auto 0;
+  box-sizing: border-box;
+  margin: 1rem 0 0;
   border: 1px solid var(--border);
   border-radius: 12px;
   object-fit: contain;
