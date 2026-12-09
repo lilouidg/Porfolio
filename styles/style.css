@@ -1,13 +1,13 @@
 :root {
-  --navy: #20243a;
-  --blue: #5546c7;
-  --teal: #5546c7;
-  --teal-dark: #4335a8;
-  --page-bg: #f6f6fb;
+  --navy: #172033;
+  --blue: #2563eb;
+  --teal: #0f766e;
+  --teal-dark: #0e7490;
+  --page-bg: #f3f6fa;
   --surface: #ffffff;
-  --text: #292d3d;
-  --muted: #5c6275;
-  --border: #e1e2ed;
+  --text: #253247;
+  --muted: #5b687a;
+  --border: #dce4ee;
   --space-1: 8px;
   --space-2: 16px;
   --space-3: 24px;
@@ -75,7 +75,7 @@ a:focus-visible,
 button:focus-visible,
 input:focus-visible,
 textarea:focus-visible {
-  outline: 3px solid #a18bff;
+  outline: 3px solid #60a5fa;
   outline-offset: 3px;
 }
 
