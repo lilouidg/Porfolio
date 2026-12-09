@@ -69,7 +69,7 @@
 .form-group input:focus,
 .form-group textarea:focus {
   border-color: var(--teal);
-  outline: 3px solid #d8d1ff;
+  outline: 3px solid #cfe8f3;
 }
 
 .form-group [aria-invalid="true"] {
@@ -137,7 +137,7 @@
   margin: var(--space-3) 0 var(--space-4);
   padding: var(--space-3);
   border-radius: 12px;
-  background: #f0edff;
+  background: #edf4fb;
 }
 
 .about-profile h2 {
