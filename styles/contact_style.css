@@ -145,6 +145,21 @@
   color: var(--navy);
 }
 
+/* Add clear separation between the About Me subsections */
+.about-profile > h2 + p + h2 {
+  margin-top: var(--space-4);
+}
+
+.learning-journey {
+  margin-top: var(--space-5);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--border);
+}
+
+.learning-journey h2 {
+  margin-top: 0;
+}
+
 .about-profile h3 {
   margin: var(--space-3) 0 var(--space-1);
   color: var(--teal-dark);
