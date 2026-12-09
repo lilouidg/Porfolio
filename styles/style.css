@@ -1,13 +1,13 @@
 :root {
-  --navy: #191a2e;
-  --blue: #5143a8;
-  --teal: #5143a8;
-  --teal-dark: #3f347f;
-  --page-bg: #f7f6f2;
+  --navy: #20243a;
+  --blue: #5546c7;
+  --teal: #5546c7;
+  --teal-dark: #4335a8;
+  --page-bg: #f6f6fb;
   --surface: #ffffff;
-  --text: #29283a;
-  --muted: #626174;
-  --border: #e6e2da;
+  --text: #292d3d;
+  --muted: #5c6275;
+  --border: #e1e2ed;
   --space-1: 8px;
   --space-2: 16px;
   --space-3: 24px;
@@ -29,7 +29,7 @@ body {
   flex-direction: column;
   min-height: 100vh;
   margin: 0;
-  background: linear-gradient(180deg, #fbfaf8 0%, var(--page-bg) 55%, #f1eff8 100%);
+  background: var(--page-bg);
   color: var(--text);
   font-family: "Fredoka", sans-serif;
   font-size: 16px;
@@ -75,7 +75,7 @@ a:focus-visible,
 button:focus-visible,
 input:focus-visible,
 textarea:focus-visible {
-  outline: 3px solid #9b83ef;
+  outline: 3px solid #a18bff;
   outline-offset: 3px;
 }
 
@@ -85,10 +85,8 @@ header {
   justify-content: space-between;
   gap: var(--space-3);
   padding: var(--space-2) max(var(--space-3), calc((100% - 1120px) / 2));
-  background: linear-gradient(115deg, #191a2e 0%, #292744 100%);
+  background: var(--navy);
   color: #ffffff;
-  border-bottom: 2px solid #b9955b;
-  box-shadow: 0 8px 24px rgb(25 26 46 / 12%);
 }
 
 header > p {
@@ -112,18 +110,16 @@ header nav ul {
 header nav a {
   display: inline-block;
   padding: var(--space-1) var(--space-2);
-  border-radius: 999px;
+  border-radius: 6px;
   color: #ffffff;
   font-weight: 600;
-  transition: background 180ms ease, color 180ms ease, transform 180ms ease;
   text-decoration: none;
 }
 
 header nav a:hover,
 header nav a:focus-visible {
-  background: #f0edff;
+  background: #ffffff;
   color: var(--navy);
-  transform: translateY(-1px);
 }
 
 .menu-toggle {
