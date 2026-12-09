@@ -193,7 +193,7 @@
 .email-card {
   width: 100%;
   max-width: 680px;
-  margin-top: var(--space-3);
+  margin-top: var(--space-5);
   padding: var(--space-4);
   border: 1px solid var(--border);
   border-radius: 16px;
