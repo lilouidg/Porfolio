@@ -86,8 +86,8 @@
   height: 2.8rem;
   place-items: center;
   border-radius: 12px;
-  background: var(--background, #eef5f7);
-  color: var(--teal, #168f91);
+  background: var(--background, #f0edff);
+  color: var(--teal);
   font-size: 1.6rem;
 }
 
