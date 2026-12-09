@@ -11,12 +11,10 @@
 .project {
   min-width: 0;
   padding: var(--space-3);
-  border: 1px solid #e7e2da;
-  border-radius: 16px;
-  background: linear-gradient(145deg, #ffffff 0%, #fcfbff 100%);
-  box-shadow: 0 10px 28px rgb(32 36 58 / 7%);
-  transition: transform 180ms ease, box-shadow 180ms ease;
-  border-top: 3px solid #b9955b;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  box-shadow: 0 4px 14px rgb(32 36 58 / 7%);
 }
 
 .workitem h3,
@@ -79,10 +77,4 @@
   border: 1px solid var(--border);
   border-radius: 12px;
   object-fit: contain;
-}
-
-.workitem:hover,
-.project:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 16px 34px rgb(32 36 58 / 11%);
 }
