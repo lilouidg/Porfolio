@@ -14,7 +14,7 @@
   border: 1px solid var(--border);
   border-radius: 16px;
   background: var(--surface);
-  box-shadow: 0 8px 24px rgb(23 50 77 / 10%);
+  box-shadow: 0 8px 24px rgb(32 36 58 / 9%);
 }
 
 .contact-card h1 {
@@ -69,7 +69,7 @@
 .form-group input:focus,
 .form-group textarea:focus {
   border-color: var(--teal);
-  outline: 3px solid #b9dfe0;
+  outline: 3px solid #d8d1ff;
 }
 
 .form-group [aria-invalid="true"] {
@@ -100,7 +100,7 @@
 .form-status {
   min-height: 1.5em;
   margin-top: var(--space-2);
-  color: #14532d;
+  color: #246344;
   font-weight: 700;
 }
 
@@ -137,7 +137,7 @@
   margin: var(--space-3) 0 var(--space-4);
   padding: var(--space-3);
   border-radius: 12px;
-  background: #edf5f7;
+  background: #f0edff;
 }
 
 .about-profile h2 {
@@ -213,7 +213,7 @@
   border: 1px solid var(--border);
   border-radius: 16px;
   background: var(--surface);
-  box-shadow: 0 8px 24px rgb(23 50 77 / 10%);
+  box-shadow: 0 8px 24px rgb(32 36 58 / 9%);
   text-align: center;
 }
 
