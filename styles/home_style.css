@@ -21,7 +21,7 @@
 
 .eyebrow {
   margin: 0;
-  color: #17636a;
+  color: #4335a8;
   font-size: 0.85rem;
   font-weight: 700;
   letter-spacing: 0.12em;
@@ -113,7 +113,7 @@
 
 /* Match the 'WHAT I'M INTO' label to the requested teal */
 .passions-section > .eyebrow {
-  color: #19585D;
+  color: #4335a8;
 }
 
 
